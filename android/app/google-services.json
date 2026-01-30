@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "304386712536",
+    "project_id": "message-me-app-b7e71",
+    "storage_bucket": "message-me-app-b7e71.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304386712536:android:5327f265a474acabea88ad",
+        "android_client_info": {
+          "package_name": "com.kamal.message_me"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaL4WxQu2A6T5fp3sbIbsLSuJXJug9xqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
